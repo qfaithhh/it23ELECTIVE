@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Tudlo AI</title><meta name="description" content="Send us a message or join an AI literacy session."><link rel="stylesheet" href="css/style.css"></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap bar"><a class="brand" href="index.html"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8"/><path d="M8 10h16v4h-6v10h-4V14H8z"/></svg>Tudlo AI</a>
+<button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="menu">Menu</button>
+<nav aria-label="Main"><ul id="menu"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html" aria-current="page">Contact</a></li></ul></nav>
+<button class="btn ghost" id="themeBtn" aria-pressed="false">Dark mode</button></div></header>
+<main id="main">
+<section class="wrap split"><div><h1>Contact us</h1>
+<p class="lead">Have a question or want to join a session? Send us a message.</p>
+<form id="contactForm" novalidate>
+<label for="name">Full name</label><input id="name" name="name" type="text" autocomplete="name" required aria-describedby="err-name"><p class="error" id="err-name"></p>
+<label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required aria-describedby="err-email"><p class="error" id="err-email"></p>
+<label for="topic">Topic</label><select id="topic" name="topic" required aria-describedby="err-topic"><option value="">Choose a topic</option><option>AI basics workshop</option><option>Prompt writing class</option><option>AI for school</option><option>AI for side income</option></select><p class="error" id="err-topic"></p>
+<label for="message">Message</label><textarea id="message" name="message" rows="5" required aria-describedby="err-message"></textarea><p class="error" id="err-message"></p>
+<label class="check"><input type="checkbox" id="agree" name="agree" required aria-describedby="err-agree"> I agree to be contacted about this request.</label><p class="error" id="err-agree"></p>
+<p><button class="btn" type="submit">Send message</button> <button class="btn ghost" type="button" id="fillSample">Fill sample data</button></p>
+<p id="formStatus" role="status"></p></form></div>
+<aside class="card"><h2>Find us</h2><p>Email: hello@ailiteracyhub.example</p><p>Location: Davao Region, Philippines</p><p>Demo note: this form runs in your browser only. Nothing is sent or stored.</p></aside></section></main>
+<footer class="site-footer"><div class="wrap"><p>&copy; 2026 Tudlo AI. Made by Chad Rizon, Quincy Faith Saberon and Kim Salazar. Class project; all images are our own placeholders.</p></div></footer>
+<script src="js/main.js"></script></body></html>
