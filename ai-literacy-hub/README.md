@@ -13,11 +13,23 @@ A static, responsive multi-page website that teaches visitors what AI is, how to
 HTML5 (semantic elements), CSS3 (Flexbox, Grid, variables, 3 breakpoints: 1024/768/480px), vanilla JavaScript (nav toggle, dark mode, lightbox, form validation, quiz, prompt builder). No server-side code.
 
 ## Live site and repository
-- Live: _add GitHub Pages link_
-- Repo: _add repository link_
+- Live: https://it23elective-5r0swutm7-memoire4.vercel.app/
+- Repo: https://github.com/qfaithhh/it23ELECTIVE.git
 
 ## Screenshots
-_Add one screenshot per page (home, about, services, gallery, contact) in /screenshots and link them here._
 
-## Credits
-Images are our own placeholders. Sources for facts are listed on the Home page.
+### Home
+![Home Page](screenshots/home.png)
+
+
+### About
+![About Page](screenshots/about.png)
+
+### Services
+![Services Page](screenshots/services.png)
+
+### Gallery
+![Gallery Page](screenshots/gallery.png)
+
+### Contact
+![Contact Page](screenshots/contact.png)
